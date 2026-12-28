@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<!-- Release details: fill data-version (e.g. "1.0.0") and data-size (e.g. "350 MB") below; every download line on the page picks them up. -->
+<html lang="en" data-version="1.0.0" data-size="217 MB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fighter Jet: Monster Strike - free flight and monster battle game for Windows</title>
+<meta name="description" content="Fly a passenger airliner across ten countries. Press F and it transforms into a fighter jet to defend cities from giant monsters. Free for Windows 10 and 11.">
+<meta name="theme-color" content="#090d16">
+<meta property="og:title" content="Fighter Jet: Monster Strike">
+<meta property="og:description" content="A peaceful flight simulator that hides a fighter jet and a war against giant monsters. Free for Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mtalha86.github.io/fighterjet-game-setup/img/brand/social_1280x640.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon_64.png" type="image/png">
+<link rel="apple-touch-icon" href="img/brand/icon_256.png">
+<link rel="preload" href="fonts/Rajdhani-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <a class="mark" href="#top" aria-label="Fighter Jet: Monster Strike, back to top">
+    <img src="img/icon_64.png" width="30" height="30" alt="">
+    <span>FIGHTER JET</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#worlds">Two worlds</a>
+    <a href="#battle">Battle</a>
+    <a href="#monsters">Monsters</a>
+    <a href="#gallery">Screens</a>
+    <a href="#controls">Controls</a>
+    <a href="#install">Install</a>
+  </nav>
+  <a class="btn btn-small" href="https://github.com/mtalha86/fighterjet-game-setup/releases/latest/download/FighterJet-Setup.exe">Download</a>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="title">
+  <img class="hero-img" src="img/hero.jpg" width="1600" height="900" alt="A fighter jet flying over a city of towers towards a giant horned creature that stands above the skyline with fireballs bursting around it" fetchpriority="high">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="eyebrow"><span class="dot"></span>Free game &middot; Windows 10 / 11</p>
+    <h1 id="title"><img class="hero-logo" src="img/brand/logo_dark.png" width="2000" height="476" alt="Fighter Jet: Monster Strike"></h1>
+    <p class="tagline">A quiet airliner. A calm sky. Then you press <kbd>F</kbd>, the wings fold back, and a giant is walking through the city below.</p>
+    <div class="dl">
+      <a class="btn btn-big" href="https://github.com/mtalha86/fighterjet-game-setup/releases/latest/download/FighterJet-Setup.exe">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 5.500l7.500-1v7H3zM11.500 4.300L21 3v8.500h-9.500zM3 12.500h7.500v7L3 18.500zM11.500 12.500H21V21l-9.500-1.300z" fill="currentColor"/></svg>
+        Download for Windows
+      </a>
+      <p class="dl-meta"><span class="js-version">Latest version</span><span class="sep">/</span><span class="js-size">64-bit installer</span><span class="sep">/</span><span>Free</span></p>
+    </div>
+  </div>
+  <dl class="stats" aria-label="The game in numbers">
+    <div><dt>Countries</dt><dd>10</dd></div>
+    <div><dt>Airports</dt><dd>30</dd></div>
+    <div><dt>Aircraft</dt><dd>4</dd></div>
+    <div><dt>Missions</dt><dd>11</dd></div>
+    <div><dt>Monsters</dt><dd>6</dd></div>
+  </dl>
+</section>
+
+<!-- ================= TWO WORLDS ================= -->
+<section class="band" id="worlds" aria-labelledby="h-worlds">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="idx">01 <span>Two worlds</span></p>
+      <h2 id="h-worlds">Same sky. Same aircraft.<br><em>One key between them.</em></h2>
+      <p class="lede">Drag the line. On one side you are a passenger pilot with a route to fly. On the other, the same machine is a fighter and the war is real.</p>
+    </header>
+
+    <div class="split reveal" id="split" style="--pos:50%">
+      <img class="split-img" src="img/split_war.jpg" width="1440" height="810" loading="lazy" alt="Fighter mode: a dark fighter jet with orange markings under a heavy dusk sky over the same farmland and canal">
+      <div class="split-top">
+        <img class="split-img" src="img/split_peace.jpg" width="1440" height="810" loading="lazy" alt="Passenger mode: a white and turquoise airliner banking over a canal and farmland in bright daylight">
+      </div>
+      <span class="split-tag tag-peace" aria-hidden="true">Passenger mode</span>
+      <span class="split-tag tag-war" aria-hidden="true">Fighter mode</span>
+      <div class="split-bar" aria-hidden="true"><span class="split-knob"><kbd>F</kbd></span></div>
+      <input class="split-range" type="range" min="0" max="100" value="50" step="1" aria-label="Slide between passenger mode and fighter mode">
+    </div>
+
+    <div class="pair">
+      <article class="world world-peace reveal" id="peace">
+        <p class="kicker">Peaceful flight</p>
+        <h3>An open world to simply fly in</h3>
+        <p>Take off, cruise and land a passenger airliner in ten countries. Nothing attacks you. Nothing hurries you. Land well and the arrival card scores your touchdown.</p>
+        <ul class="ticks">
+          <li><b>10 countries, 30 airports</b> - Pakistan, UAE, Turkey, Egypt, Italy, France, UK, USA, Japan, Australia</li>
+          <li><b>Four aircraft types</b>, flown from take-off to landing</li>
+          <li><b>Weather and time of day</b> you can change as you fly</li>
+          <li><b>World map, flight planner, departures board</b></li>
+          <li><b>Training mode</b> teaches flying one step at a time</li>
+          <li><b>Autopilot</b> can fly the whole trip while you watch</li>
+          <li><b>Get out and walk</b> the city, and take photos for your pilot's notebook</li>
+        </ul>
+      </article>
+      <article class="world world-war reveal">
+        <p class="kicker">Monster strike</p>
+        <h3>Under the calm, something is rising</h3>
+        <p>In the air, press <kbd>F</kbd>. The airliner mechanically transforms into a twin-engine fighter jet, and giant monsters rise in the cities and walk the streets.</p>
+        <ul class="ticks">
+          <li><b>Attack from the air</b> - the monsters stay on the ground, you do not</li>
+          <li><b>Cannon, homing missiles, swarm, rockets</b>, flares and boost</li>
+          <li><b>Buildings take damage</b> and collapse</li>
+          <li><b>Army tanks</b> fight alongside you</li>
+          <li><b>Fighter autopilot</b> flies the attack runs while you fire</li>
+          <li><b>Eleven missions</b>, credits and upgrades in the hangar</li>
+          <li><b>Press F again</b> and you are a passenger pilot once more</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PEACE SCREENS ================= -->
+<section class="band band-alt" aria-labelledby="h-deck">
+  <div class="wrap deck">
+    <div class="deck-copy reveal">
+      <p class="idx">02 <span>Peaceful flight</span></p>
+      <h2 id="h-deck">Plan it. Fly it.<br><em>Land it well.</em></h2>
+      <p class="lede">Pick a country, a departure and a destination, an aircraft, the hour and the weather. The departures board at every airport offers the next leg, and the world map takes you abroad.</p>
+      <p class="lede">New to flying? Training mode walks you through it, and the autopilot can take over at any time.</p>
+    </div>
+    <div class="deck-shots reveal">
+      <figure class="frame shot-a">
+        <img src="img/thumb/shot_planner.jpg" width="800" height="450" loading="lazy" alt="Flight planner screen: country list, departure and destination airport cards for Karachi and Islamabad, and a route map">
+        <figcaption>Flight planner</figcaption>
+      </figure>
+      <figure class="frame shot-b">
+        <img src="img/thumb/shot_landing.jpg" width="800" height="386" loading="lazy" alt="Arrival card after landing at Islamabad showing a landing score of 86 out of 100 above the airliner on the runway">
+        <figcaption>Arrival card</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE SWITCH ================= -->
+<section class="switch" id="switch" aria-labelledby="h-switch">
+  <img class="switch-img" src="img/shot_transform.jpg" width="1600" height="900" loading="lazy" alt="Mid-transformation: the aircraft, now dark with orange-tipped wings swept back, high over a canal and open land">
+  <div class="switch-shade" aria-hidden="true"></div>
+  <div class="wrap switch-inner reveal">
+    <p class="idx">03 <span>The switch</span></p>
+    <h2 id="h-switch">Press <kbd class="key-xl">F</kbd></h2>
+    <p class="lede">Anywhere in the air. The airliner mechanically transforms into the fighter, and your speed and heading carry straight through. Press it again to change back, as often as you like.</p>
+  </div>
+</section>
+
+<!-- ================= BATTLE ================= -->
+<section class="band" id="battle" aria-labelledby="h-battle">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="idx">04 <span>The battle</span></p>
+      <h2 id="h-battle">They walk the streets.<br><em>You own the air.</em></h2>
+      <p class="lede">Dive on the city, lock on and let go. Towers crack and fall around the fight, and the army's tanks hold the ground with you.</p>
+    </header>
+
+    <figure class="frame battle-shot reveal">
+      <img src="img/shot_battle.jpg" width="1600" height="900" loading="lazy" alt="Fighter display during mission City on Fire: the jet closing on the Lava Behemoth, which towers over the city blocks, with missile trails, a locked target, radar and weapon panels">
+      <figcaption>Mission 7 of 11 - City on Fire</figcaption>
+    </figure>
+
+    <ul class="arsenal">
+      <li class="reveal"><kbd>Space</kbd><h3>Cannon</h3><p>Always ready. Hold it on the target as you dive.</p></li>
+      <li class="reveal"><kbd>R</kbd><h3>Missile pair</h3><p>Two homing missiles that lock on and chase the target down.</p></li>
+      <li class="reveal"><kbd>U</kbd><h3>Missile swarm</h3><p>Empty the rails in one go when it has to end now.</p></li>
+      <li class="reveal"><kbd>T</kbd><h3>Rocket salvo</h3><p>A spread of rockets for a slow target on the ground.</p></li>
+      <li class="reveal"><kbd>X</kbd><h3>Flares</h3><p>Break away and drop decoys when the warning sounds.</p></li>
+      <li class="reveal"><kbd>B</kbd><h3>Boost</h3><p>Hold for a burst of speed in or out of the fight.</p></li>
+      <li class="reveal"><kbd>Z</kbd><h3>Fighter autopilot</h3><p>It flies the attack runs. You pick the weapon and fire.</p></li>
+      <li class="reveal ally"><span class="ally-tag">Ally</span><h3>Army tanks</h3><p>Ground forces ring the monster and fight alongside you.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= MONSTERS ================= -->
+<!-- Pictures: drop img/monster_<key>.jpg (about 4:5, 800 px wide or more) and it replaces the drawn panel automatically. -->
+<section class="band band-alt" id="monsters" aria-labelledby="h-monsters">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="idx">05 <span>Threat roster</span></p>
+      <h2 id="h-monsters">Six giants.<br><em>Each one worse than the last.</em></h2>
+      <p class="lede">All six are original creatures made for this game.</p>
+    </header>
+
+    <ol class="roster">
+      <li class="beast reveal" style="--tone:#e0863f">
+        <div class="beast-art">
+          <svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="g-fill" d="M0 250V196c22-8 34-40 52-58l6-34 12 26 8-44 14 38 12-52 12 50 16-38 6 44 14-26 4 36c18 14 30 44 44 58v54z"/><path class="g-line" d="M20 214h160M36 228h128"/></svg>
+          <span class="novis">No visual yet</span>
+          <img src="img/monster_titan_rex.jpg" width="880" height="1100" alt="Titan Rex, a blue two-legged giant in bone-white armour with a crest of spikes and a glowing chest, standing in farmland ahead of the fighter jet" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="beast-body">
+          <p class="beast-no">Threat 01 <span>City Under Attack</span></p>
+          <h3>Titan Rex</h3>
+          <p>A blue giant in bone-white armour with a crest of spikes and a furnace glowing in its chest. The first to rise, and it walks straight for the towers.</p>
+        </div>
+      </li>
+      <li class="beast reveal" style="--tone:#8e9fe6">
+        <div class="beast-art">
+          <svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="g-fill" d="M0 250v-70l30-60 18 40 22-74 30 58 30-58 22 74 18-40 30 60v70z"/><path class="g-eye" d="M62 150l30 12-26 6zM138 150l-30 12 26 6z"/></svg>
+          <span class="novis">No visual yet</span>
+          <img src="img/monster_night_stalker.jpg" width="880" height="1100" alt="Night Stalker, a long low dark blue creature on four legs with pale glowing spots and a blade-like tail, crossing fields ahead of the fighter jet" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="beast-body">
+          <p class="beast-no">Threat 02 <span>Hunter in the Streets</span></p>
+          <h3>Night Stalker</h3>
+          <p>Low, long and midnight blue, speckled with pale lights and ending in a blade of a tail. It runs on four legs and it does not stop.</p>
+        </div>
+      </li>
+      <li class="beast reveal" style="--tone:#c9a067">
+        <div class="beast-art">
+          <svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="g-fill" d="M0 250v-60l24-34 30-10 20-36 52-6 30 30 26 8 18 44v64z"/><path class="g-line" d="M100 104l-12 34 22 22-18 30 14 26-10 34M88 138l-30 18M110 160l34 12"/></svg>
+          <span class="novis">No visual yet</span>
+          <img src="img/monster_earth_destroyer.jpg" width="880" height="1100" alt="Earth Destroyer, a huge hunched creature of orange-red rock plates with turquoise crystals on its back and golden claws, looming over the fighter jet" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="beast-body">
+          <p class="beast-no">Threat 03 <span>The Ground Shakes</span></p>
+          <h3>Earth Destroyer</h3>
+          <p>A hunched mountain of red rock plates with crystals growing from its back, walking on its knuckles and digging golden claws into the ground.</p>
+        </div>
+      </li>
+      <li class="beast reveal" style="--tone:#ff6a2b">
+        <div class="beast-art">
+          <svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="g-fill" d="M0 250v-50c20-40 40-84 100-88 60 4 80 48 100 88v50z"/><path class="g-line hot" d="M100 112l-8 40 18 26-22 34 10 38M92 152l-40 30-10 40M110 178l40 22 14 30"/><circle class="g-eye" cx="78" cy="138" r="4"/><circle class="g-eye" cx="122" cy="138" r="4"/></svg>
+          <span class="novis">No visual yet</span>
+          <img src="img/monster_lava_behemoth.jpg" width="880" height="1100" alt="Lava Behemoth, a horned four-legged beast with glowing cracks in its hide and a volcano cone on its back, in farmland ahead of the fighter jet" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="beast-body">
+          <p class="beast-no">Threat 04 <span>City on Fire</span></p>
+          <h3>Lava Behemoth</h3>
+          <p>A horned beast with a volcano on its back. Fire shows through every crack in its hide, and the city burns wherever it has been.</p>
+        </div>
+      </li>
+      <li class="beast reveal" style="--tone:#4fc3d9">
+        <div class="beast-art">
+          <svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="g-fill" d="M0 250v-46c30-10 44-60 70-84l10-40 14 34c30 4 50 36 62 60 14 14 30 22 44 30v46z"/><path class="g-line" d="M0 196c16-10 32-10 50 0s34 10 50 0 34-10 50 0 34 10 50 0M0 220c16-10 32-10 50 0s34 10 50 0 34-10 50 0 34 10 50 0"/></svg>
+          <span class="novis">No visual yet</span>
+          <img src="img/monster_ocean_colossus.jpg" width="880" height="1100" alt="Ocean Colossus, a sea-green giant with coral on its shoulders, a glowing lure above its head and one enormous orange claw, facing the fighter jet" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="beast-body">
+          <p class="beast-no">Threat 05 <span>From the Deep</span></p>
+          <h3>Ocean Colossus</h3>
+          <p>Sea-green and crusted with coral, with a lantern lure swinging over its head and one claw big enough to close around a tower.</p>
+        </div>
+      </li>
+      <li class="beast beast-final reveal" style="--tone:#f0443a">
+        <div class="beast-art">
+          <svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g transform="translate(14 34) scale(.86)"><circle class="g-fill" cx="100" cy="130" r="74"/><path class="g-line hot" d="M100 56v22M137 66l-11 19M164 93l-19 11M174 130h-22M164 167l-19-11M137 194l-11-19M100 204v-22M63 194l11-19M36 167l19-11M26 130h22M36 93l19 11M63 66l11 19"/><circle class="g-core" cx="100" cy="130" r="30"/></g></svg>
+          <span class="novis">No visual yet</span>
+          <img src="img/monster_world_eater.jpg" width="880" height="1100" alt="The World Eater, a bone-white creature on long spiked legs with a dark red maw, standing over farmland ahead of the fighter jet" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="beast-body">
+          <p class="beast-no">Threat 06 <span>Final mission</span></p>
+          <h3>The World Eater</h3>
+          <p>Bone white, on legs like spiked stilts, with a dark red maw where a face should be. Everything you earned in the hangar was for this.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<!-- Pictures: replace a file in img/ and its smaller copy in img/thumb/ under the same name. -->
+<section class="band" id="gallery" aria-labelledby="h-gallery">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="idx">06 <span>Screens</span></p>
+      <h2 id="h-gallery">Straight from the game</h2>
+    </header>
+    <ul class="gallery" id="shots">
+      <li class="reveal big"><a href="img/shot_city.jpg" data-cap="Titan Rex above the skyline"><img src="img/thumb/shot_city.jpg" width="800" height="450" loading="lazy" alt="Fighter jet over a dense city of towers with Titan Rex standing taller than the buildings ahead"></a></li>
+      <li class="reveal"><a href="img/shot_battle.jpg" data-cap="City on Fire - locked on"><img src="img/thumb/shot_battle.jpg" width="800" height="450" loading="lazy" alt="Fighter display with the Lava Behemoth towering over the city, missile trails and a locked target"></a></li>
+      <li class="reveal"><a href="img/shot_fireball.jpg" data-cap="Direct hit"><img src="img/thumb/shot_fireball.jpg" width="800" height="450" loading="lazy" alt="Fighter display as the Lava Behemoth is swallowed by a fireball at the edge of the city"></a></li>
+      <li class="reveal"><a href="img/shot_monster.jpg" data-cap="Missile swarm on Titan Rex"><img src="img/thumb/shot_monster.jpg" width="800" height="450" loading="lazy" alt="A fan of missile trails closing on Titan Rex as it stands over a village in the fields, the fighter jet behind"></a></li>
+      <li class="reveal"><a href="img/shot_airliner.jpg" data-cap="Passenger mode - a calm morning"><img src="img/thumb/shot_airliner.jpg" width="800" height="450" loading="lazy" alt="White and turquoise airliner banking over a canal and fields in daylight"></a></li>
+      <li class="reveal"><a href="img/shot_transform.jpg" data-cap="Half way through the transformation"><img src="img/thumb/shot_transform.jpg" width="800" height="450" loading="lazy" alt="The aircraft mid-transformation with wings swept back"></a></li>
+      <li class="reveal"><a href="img/shot_planner.jpg" data-cap="Flight planner"><img src="img/thumb/shot_planner.jpg" width="800" height="450" loading="lazy" alt="Flight planner with airport cards and a route map"></a></li>
+      <li class="reveal"><a href="img/shot_departures.jpg" data-cap="Departures board"><img src="img/thumb/shot_departures.jpg" width="800" height="439" loading="lazy" alt="Departures board listing airports in Pakistan, the United Arab Emirates, Turkey, Egypt, Italy and France"></a></li>
+      <li class="reveal"><a href="img/shot_landing.jpg" data-cap="Arrival card - 86 out of 100"><img src="img/thumb/shot_landing.jpg" width="800" height="386" loading="lazy" alt="Arrival card with a landing score above the airliner on the runway"></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= CONTROLS ================= -->
+<section class="band band-alt" id="controls" aria-labelledby="h-controls">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="idx">07 <span>Controls</span></p>
+      <h2 id="h-controls">Keys for the fighter</h2>
+      <p class="lede">Press <kbd>F1</kbd> in the game for every key, in either mode.</p>
+    </header>
+    <div class="keys">
+      <table class="keytable frame reveal">
+        <caption>Flying</caption>
+        <tbody>
+          <tr><th scope="row"><kbd>W</kbd></th><td>Nose down</td></tr>
+          <tr><th scope="row"><kbd>S</kbd></th><td>Nose up</td></tr>
+          <tr><th scope="row"><kbd>A</kbd> <kbd>D</kbd></th><td>Roll left / right</td></tr>
+          <tr><th scope="row"><kbd>Q</kbd> <kbd>E</kbd></th><td>Rudder</td></tr>
+          <tr><th scope="row"><kbd>Shift</kbd></th><td>Power up</td></tr>
+          <tr><th scope="row"><kbd>Ctrl</kbd></th><td>Power down</td></tr>
+          <tr><th scope="row"><kbd>B</kbd></th><td>Boost (hold)</td></tr>
+          <tr><th scope="row"><kbd>Z</kbd></th><td>Autopilot</td></tr>
+          <tr><th scope="row"><kbd>F</kbd></th><td>Transform</td></tr>
+        </tbody>
+      </table>
+      <table class="keytable frame reveal">
+        <caption>Weapons</caption>
+        <tbody>
+          <tr><th scope="row"><kbd>Space</kbd></th><td>Cannon</td></tr>
+          <tr><th scope="row"><kbd>R</kbd></th><td>Pair of homing missiles</td></tr>
+          <tr><th scope="row"><kbd>U</kbd></th><td>Missile swarm</td></tr>
+          <tr><th scope="row"><kbd>T</kbd></th><td>Rocket salvo</td></tr>
+          <tr><th scope="row"><kbd>X</kbd></th><td>Flares</td></tr>
+        </tbody>
+      </table>
+      <table class="keytable frame reveal">
+        <caption>View and help</caption>
+        <tbody>
+          <tr><th scope="row"><kbd>C</kbd></th><td>Change view</td></tr>
+          <tr><th scope="row"><kbd>M</kbd></th><td>World map</td></tr>
+          <tr><th scope="row"><kbd>F1</kbd></th><td>All keys</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INSTALL ================= -->
+<section class="band" id="install" aria-labelledby="h-install">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="idx">08 <span>Install</span></p>
+      <h2 id="h-install">In the air in three steps</h2>
+    </header>
+    <ol class="steps">
+      <li class="reveal"><span class="step-no">1</span><h3>Download</h3><p>Get <a href="https://github.com/mtalha86/fighterjet-game-setup/releases/latest/download/FighterJet-Setup.exe">FighterJet-Setup.exe</a>. It is free.</p></li>
+      <li class="reveal"><span class="step-no">2</span><h3>Run the setup</h3><p>Windows SmartScreen may warn you, because the installer is not signed. Choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
+      <li class="reveal"><span class="step-no">3</span><h3>Fly</h3><p>Start the game, pick a country and a flight, and take off. Training mode is in the menu.</p></li>
+    </ol>
+
+    <div class="specs">
+      <div class="frame req reveal">
+        <h3>System requirements</h3>
+        <dl>
+          <div><dt>System</dt><dd>Windows 10 or 11, 64-bit</dd></div>
+          <div><dt>Graphics</dt><dd>Runs on integrated graphics; four quality levels</dd></div>
+          <div><dt>Controls</dt><dd>Keyboard</dd></div>
+          <div><dt>Price</dt><dd>Free</dd></div>
+        </dl>
+      </div>
+      <div class="faq reveal">
+        <h3>Questions</h3>
+        <details><summary>Why does Windows show a warning?</summary><p>The installer is not code-signed, so SmartScreen does not know it yet. Choose More info, then Run anyway.</p></details>
+        <details><summary>Will it run on a laptop without a graphics card?</summary><p>Yes. The game runs on integrated graphics and has four quality levels to choose from.</p></details>
+        <details><summary>Do I have to fight?</summary><p>No. The monsters only rise once you transform. Stay in passenger mode and the world stays peaceful for as long as you like.</p></details>
+        <details><summary>I have never flown a simulator. Is that a problem?</summary><p>No. Training mode teaches you one step at a time, and the autopilot can fly the whole trip.</p></details>
+        <details><summary>Are the airlines and monsters real brands?</summary><p>No. Everything in the game is original or CC0. There are no real airline names or logos.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CALL ================= -->
+<section class="final" aria-labelledby="h-final">
+  <div class="wrap final-inner reveal">
+    <h2 id="h-final">The city is waiting.</h2>
+    <div class="dl">
+      <a class="btn btn-big" href="https://github.com/mtalha86/fighterjet-game-setup/releases/latest/download/FighterJet-Setup.exe">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 5.500l7.500-1v7H3zM11.500 4.300L21 3v8.500h-9.500zM3 12.500h7.500v7L3 18.500zM11.500 12.500H21V21l-9.500-1.300z" fill="currentColor"/></svg>
+        Download for Windows
+      </a>
+      <p class="dl-meta"><span class="js-version">Latest version</span><span class="sep">/</span><span class="js-size">64-bit installer</span><span class="sep">/</span><span>Free</span></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p class="foot-mark">FIGHTER JET <span>Monster Strike</span></p>
+    <p>Free to download and play. Made with Godot 4.8. All game assets are original or CC0; no real airline names or logos. Rajdhani typeface under the <a href="fonts/OFL.txt">SIL Open Font License</a>.</p>
+    <p class="foot-links"><a href="https://github.com/mtalha86/fighterjet-game-setup">GitHub</a><a href="https://github.com/mtalha86/fighterjet-game-setup/releases">All releases</a><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+  <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous screenshot">&#8592;</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" aria-label="Next screenshot">&#8594;</button>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

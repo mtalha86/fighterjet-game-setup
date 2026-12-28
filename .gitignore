@@ -1,0 +1,21 @@
+# Installers and builds are published as release files, not committed
+*.exe
+*.msi
+*.zip
+*.7z
+*.pck
+
+# Working files
+*.psd
+*.xcf
+*.blend1
+*.tmp
+*.log
+.playwright-mcp/
+
+# System and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
