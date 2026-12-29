@@ -10,7 +10,7 @@
 
 <p align="center">
   <b>A peaceful airliner simulator that hides a fighter jet and a war against giant monsters.</b><br>
-  Fly passengers across ten countries. Press <kbd>F</kbd> in the air, and your airliner transforms into a fighter jet to defend cities from giant monsters.
+  Fly passengers across ten countries. Press <kbd>Tab</kbd> in the air, and your airliner transforms into a fighter jet to defend cities from giant monsters.
 </p>
 
 <p align="center">
@@ -74,7 +74,7 @@ An open world to simply fly in. Nothing attacks you and nothing hurries you.
 
 ### The switch
 
-Press <kbd>F</kbd> in the air. The airliner mechanically transforms into a twin-engine fighter jet. Press it again to change back.
+Press <kbd>Tab</kbd> in the air. The airliner mechanically transforms into a twin-engine fighter jet. Press it again to change back.
 
 ### The battle
 
@@ -109,7 +109,7 @@ Fighter mode. Press <kbd>F1</kbd> in the game to see every key.
 | <kbd>Q</kbd> / <kbd>E</kbd> | Rudder | | <kbd>T</kbd> | Rocket salvo |
 | <kbd>Shift</kbd> | Power up; in the fighter, hold for **Mach 5** | | <kbd>X</kbd> | Hypersonic missile |
 | <kbd>Ctrl</kbd> | Power down | | <kbd>G</kbd> | Nova missile |
-| <kbd>B</kbd> (hold) | Mach 5 as well | | <kbd>F</kbd> | Transform |
+| <kbd>B</kbd> (hold) | Mach 5 as well | | <kbd>Tab</kbd> | Transform |
 | <kbd>Z</kbd> | Autopilot | | <kbd>C</kbd> / <kbd>M</kbd> | Change view / world map |
 
 ## System requirements
