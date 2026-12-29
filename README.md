@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://mtalha86.github.io/fighterjet-game-setup/">
-    <img src="docs/img/banner.jpg" alt="A fighter jet flying over a city towards a giant horned creature surrounded by fireballs" width="100%">
+    <img src="docs/img/banner.jpg" alt="A fighter jet fires a missile swarm at Iron Titan, a giant robot standing in the sea before a city" width="100%">
   </a>
 </p>
 
@@ -42,13 +42,13 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/img/shot_city.jpg" alt="Fighter jet over a city with Titan Rex standing taller than the towers"><br><sub>Titan Rex above the skyline</sub></td>
-    <td width="33%"><img src="docs/img/shot_battle.jpg" alt="Fighter display with the Lava Behemoth towering over the city and a locked target"><br><sub>City on Fire - locked on</sub></td>
-    <td width="33%"><img src="docs/img/shot_fireball.jpg" alt="The Lava Behemoth swallowed by a fireball at the edge of the city"><br><sub>Direct hit</sub></td>
+    <td width="33%"><img src="docs/img/shot_city.jpg" alt="Fighter jet closing on the Rubble Golem, which stands taller than the towers around it"><br><sub>Rubble Golem above the skyline</sub></td>
+    <td width="33%"><img src="docs/img/shot_battle.jpg" alt="Fighter display with the Glass Stag over the city, missile trails and a locked target"><br><sub>Locked on</sub></td>
+    <td width="33%"><img src="docs/img/shot_fireball.jpg" alt="The violet shock sphere of a Nova missile around the Lava Behemoth"><br><sub>Nova strike</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/img/shot_monster.jpg" alt="A fan of missile trails closing on Titan Rex in the fields"><br><sub>Missile swarm on Titan Rex</sub></td>
-    <td><img src="docs/img/shot_airliner.jpg" alt="Airliner banking over a canal and fields in daylight"><br><sub>Passenger mode</sub></td>
+    <td><img src="docs/img/shot_monster.jpg" alt="A fan of missile trails closing on the Blade Cobra at the shore"><br><sub>Missile swarm on the Blade Cobra</sub></td>
+    <td><img src="docs/img/shot_airliner.jpg" alt="White and turquoise airliner over the sea off a large city"><br><sub>Passenger mode</sub></td>
     <td><img src="docs/img/shot_transform.jpg" alt="The aircraft half way through its transformation"><br><sub>Half way through the transformation</sub></td>
   </tr>
   <tr>
@@ -78,14 +78,18 @@ Press <kbd>F</kbd> in the air. The airliner mechanically transforms into a twin-
 
 ### The battle
 
-Giant original monsters rise in the cities and walk the streets. They stay on the ground. You attack from the air.
+Giant original monsters rise far out in the country and march on the cities. They stay on the ground. You attack from the air, and you see them coming from miles away.
 
-- **Weapons** - cannon, paired homing missiles, a missile swarm, rocket salvos, flares and boost
+- **It never ends** - different monsters and robots keep coming, one after another and up to three at once
+- **Weapons** - hypersonic missiles, Nova missiles, paired homing missiles, a missile swarm, rocket salvos and cannon
+- **Hypersonic flight** - hold Shift and the jet goes to Mach 5, with a sonic boom on the way
 - **Buildings take damage and collapse**
 - **Army tanks fight alongside you**
 - **Fighter autopilot** can fly the attack runs while you fire
 - **Eleven missions and upgrades**
-- **Six monsters** - Titan Rex, Night Stalker, Earth Destroyer, Lava Behemoth, Ocean Colossus and The World Eater
+- **Fourteen monsters** - Titan Rex, Night Stalker, Earth Destroyer, Lava Behemoth, Ocean Colossus, Blade Cobra, Scythe Mantis, Glass Stag, Spore Colossus, Rubble Golem, Bastion Tortoise, Three Crowns, Bone Mammoth and The World Eater
+- **Four giant robots** - Iron Titan, Siege Walker, Blade Sentinel and Scrap King, with laser streams and guided rockets
+- **Eight variants** of every one of them, with other colours, sizes and strengths
 
 ## How to install
 
@@ -103,10 +107,10 @@ Fighter mode. Press <kbd>F1</kbd> in the game to see every key.
 | <kbd>S</kbd> | Nose up | | <kbd>R</kbd> | Pair of homing missiles |
 | <kbd>A</kbd> / <kbd>D</kbd> | Roll left / right | | <kbd>U</kbd> | Missile swarm |
 | <kbd>Q</kbd> / <kbd>E</kbd> | Rudder | | <kbd>T</kbd> | Rocket salvo |
-| <kbd>Shift</kbd> | Power up | | <kbd>X</kbd> | Flares |
-| <kbd>Ctrl</kbd> | Power down | | <kbd>F</kbd> | Transform |
-| <kbd>B</kbd> (hold) | Boost | | <kbd>C</kbd> | Change view |
-| <kbd>Z</kbd> | Autopilot | | <kbd>M</kbd> | World map |
+| <kbd>Shift</kbd> | Power up; in the fighter, hold for **Mach 5** | | <kbd>X</kbd> | Hypersonic missile |
+| <kbd>Ctrl</kbd> | Power down | | <kbd>G</kbd> | Nova missile |
+| <kbd>B</kbd> (hold) | Mach 5 as well | | <kbd>F</kbd> | Transform |
+| <kbd>Z</kbd> | Autopilot | | <kbd>C</kbd> / <kbd>M</kbd> | Change view / world map |
 
 ## System requirements
 
