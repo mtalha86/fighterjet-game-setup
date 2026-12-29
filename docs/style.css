@@ -117,7 +117,7 @@ figcaption{padding:.55em .9em .5em;font:600 .85rem/1.2 var(--font);letter-spacin
 .tag-war{right:16px;color:var(--orange-hi);border-color:rgba(238,122,48,.6)}
 .split-bar{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--amber);box-shadow:0 0 18px rgba(243,183,101,.7);pointer-events:none}
 .split-knob{position:absolute;top:50%;left:50%;display:grid;place-items:center;width:58px;height:58px;transform:translate(-50%,-50%) rotate(45deg);background:#0b111c;border:2px solid var(--amber);box-shadow:0 6px 24px rgba(0,0,0,.6)}
-.split-knob kbd{transform:rotate(-45deg);border:0;background:none;font-size:1.5rem;min-width:0;padding:0}
+.split-knob kbd{transform:rotate(-45deg);border:0;background:none;font-size:1.15rem;min-width:0;padding:0}
 .split-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
 .split:has(.split-range:focus-visible){outline:3px solid var(--amber);outline-offset:4px}
 
@@ -261,7 +261,7 @@ details p{padding:0 2rem 1.1rem 0;color:var(--muted)}
   .split-tag{top:10px;font-size:.6rem;letter-spacing:.08em}
   .tag-peace{left:10px}.tag-war{right:10px}
   .split-knob{width:44px;height:44px}
-  .split-knob kbd{font-size:1.15rem}
+  .split-knob kbd{font-size:.9rem}
   .switch-shade{background:linear-gradient(180deg,var(--bg) 0,rgba(9,13,22,.9) 8%,rgba(9,13,22,.88) 60%,rgba(9,13,22,.45) 70%,rgba(9,13,22,.05) 80%,rgba(9,13,22,0) 90%,var(--bg) 100%)}
   .switch{align-items:flex-start;padding-top:64px;min-height:680px}
   .switch-img{object-position:50% 100%}
